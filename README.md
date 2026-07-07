@@ -43,10 +43,11 @@ I'm a passionate **Computer Science & Engineering student** from Andhra Pradesh,
 # 📈 Coding Profiles
 
 <p align="left">
-  <a href="https://leetcode.com/u/leela-praharshitha" target="_blank">
+  <a href="https://leetcode.com/u/gCZvTk3jNP/" target="_blank">
     <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://www.codechef.com/users/vu241fa04125" target="_blank">
+
+  <a href="https://www.codechef.com/users/vu_241fa04317" target="_blank">
     <img src="https://img.shields.io/badge/-CodeChef-5B4636?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef" />
   </a>
 </p>
@@ -90,9 +91,11 @@ I enjoy solving challenging algorithmic problems, optimizing code for better per
 - 📧 **Email:** asrithaballepalli57@gmail.com
 - 💼 **LinkedIn:** https://www.linkedin.com/in/asritha-ballepalli-12a9863a8
 - 🐙 **GitHub:** https://github.com/Asritha-317
+- 💻 **LeetCode:** https://leetcode.com/u/gCZvTk3jNP/
+- 🍜 **CodeChef:** https://www.codechef.com/users/vu_241fa04317
 
 ---
 
 <p align="center">
-✨ Thanks for visiting my profile! ✨
+✨ <b>Thanks for visiting my profile!</b> 😊
 </p>
